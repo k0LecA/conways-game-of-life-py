@@ -16,4 +16,9 @@ pip install numpy
 python main.py
 ```
 
-Board size, number of generations and delay between generations can be changed using `MATRIX_ROWS`, `MATRIX_COLS`, `GENERATIONS` and `SLEEP_TIME`.
+Board size, number of generations and delay can be changed using `MATRIX_ROWS`, `MATRIX_COLS`, `GENERATIONS` and `SLEEP_TIME`.
+
+## Development notes
+
+- Time spent: ~1h
+- AI tools: ChatGPT was used to clarify Python syntax, understand NumPy indexing, discuss boundary handling and review the final solution against the requirements.
